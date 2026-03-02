@@ -1,0 +1,2 @@
+# DRIVEWATCH-CAN-ENABLED-ENGINE-INDICATOR-MONITORING-PANEL
+DRIVEWATCH is a CAN-enabled engine monitoring panel developed using Embedded C. The system receives real-time CAN messages from the ECU and extracts parameters such as indicator status, fuel level, and engine temperature. Based on the data, it activates warning indicators &amp;updates displays, ensuring reliable vehicle data monitoring and diagnostics.
